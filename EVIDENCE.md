@@ -18,7 +18,7 @@ submit the final CI run as a separate PDF or screenshot.
 
 - Starting commit: [56526bdf8a93aab573ff3b96244c4f054c662f81]
 - Reused lab files, tests and examples: [.git/, .github/, .github/workflows, calculator.py, check.sh, Dockerfile, exam.uraz, keep-demo.log, math_exam.py, README.md, REQUIREMENTS.txt, requirements-dev.txt, run.sh, test_calculator.py, .env, .gitignore]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
+- Feature branch and PR: [Features, https://github.com/Th3Kurtz/calculator/tree/Features and saved PR file in evidence/]
 - Self-review: [what you checked in the diff and the outcome]
 
 ## 2. Test failure, diagnosis and fix
