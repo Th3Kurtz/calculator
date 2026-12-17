@@ -28,11 +28,11 @@ missing feature is acceptable; retain the test in the final suite.
 
 - Requirement and retained test: R5, test_batch_calculator
 - Expected result and actual failure: expected output of 12, instead "NotImplementedError" because function had not been written yet
-- Before/fix commits: [aa7fdf242e7397a021a43cce918c2b29c9b79dba, hashes]
-- Failing/passing local runs: [commands, outcomes and saved log paths]
-- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
-- CI diagnosis: [event, runner, job, failed step and useful log message]
-- Cause and implementation fix: [explain what changed and why]
+- Before/fix commits: aa7fdf242e7397a021a43cce918c2b29c9b79dba, 810f8a93b69ea6ba5c964eb5ed2e99b1edd3eb4c
+- Failing/passing local runs: evidence/local-before.txt, evidence/local-after.txt
+- Failing/passing CI runs: evidence/ci-before.txt & evidence/ci-before.png, evidence/ci-after.txt & evidence/ci-after.png
+- CI diagnosis: evidence/ci-before.txt
+- Cause and implementation fix: An error was caused because the function process_calculation was not yet written so i wrote it
 
 ## 3. Repeatable checks and local hook
 
