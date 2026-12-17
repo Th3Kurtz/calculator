@@ -16,8 +16,8 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
-- Starting commit: [56526bdf8a93aab573ff3b96244c4f054c662f81]
-- Reused lab files, tests and examples: [.git/, .github/, .github/workflows, calculator.py, check.sh, Dockerfile, exam.uraz, keep-demo.log, math_exam.py, README.md, REQUIREMENTS.txt, requirements-dev.txt, run.sh, test_calculator.py, .env, .gitignore]
+- Starting commit: 56526bdf8a93aab573ff3b96244c4f054c662f81
+- Reused lab files, tests and examples: .git/, .github/, .github/workflows, calculator.py, check.sh, Dockerfile, exam.uraz, keep-demo.log, math_exam.py, README.md, REQUIREMENTS.txt, requirements-dev.txt, run.sh, test_calculator.py, .env, .gitignore
 - Feature branch and PR: [Features, https://github.com/Th3Kurtz/calculator/tree/Features and saved PR file in evidence/]
 - Self-review: [what you checked in the diff and the outcome]
 
@@ -26,9 +26,9 @@ submit the final CI run as a separate PDF or screenshot.
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
+- Requirement and retained test: R5, test_batch_calculator
+- Expected result and actual failure: expected output of 12, instead "NotImplementedError" because function had not been written yet
+- Before/fix commits: [aa7fdf242e7397a021a43cce918c2b29c9b79dba, hashes]
 - Failing/passing local runs: [commands, outcomes and saved log paths]
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
 - CI diagnosis: [event, runner, job, failed step and useful log message]
